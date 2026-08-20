@@ -1132,6 +1132,7 @@ class MjSim:
         - depth (float array): depth buffer from camera (only returned
             if depth=True)
         """
+        # breakpoint()
         if camera_name is None:
             camera_id = None
         else:

@@ -160,10 +160,12 @@ class GR1FloatingBody(GR1):
 
     @property
     def base_xpos_offset(self):
+        # Matches GR1's base_xpos_offset exactly, so GR1FloatingBody spawns at
+        # the same position in the kitchen as plain GR1.
         return {
-            "bins": (-0.30, -0.1, 0.97),
-            "empty": (-0.29, 0, 0.97),
-            "table": lambda table_length: (-0.15 - table_length / 2, 0, 0.97),
+            "bins": (-0.30, -0.1, 0.95),
+            "empty": (-0.29, 0, 0.95),
+            "table": lambda table_length: (-0.15 - table_length / 2, 0, 0.95),
         }
 
 
