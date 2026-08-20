@@ -51,11 +51,33 @@
         },
         "torso": {
             "type": "JOINT_POSITION",
-            "interpolation": "null"
+            "input_max": 1,
+            "input_min": -1,
+            "input_type": "absolute",
+            "output_max": 0.5,
+            "output_min": -0.5,
+            "kd": 450,
+            "kv": 450,
+            "kp": 5000,
+            "velocity_limits": [-1, 1],
+            "kp_limits": [0, 5000],
+            "interpolation": null,
+            "ramp_ratio": 0.2
         },
         "head": {
             "type": "JOINT_POSITION",
-            "interpolation": "null"
+            "input_max": 1,
+            "input_min": -1,
+            "input_type": "absolute",
+            "output_max": 0.5,
+            "output_min": -0.5,
+            "kd": 450,
+            "kv": 450,
+            "kp": 5000,
+            "velocity_limits": [-1, 1],
+            "kp_limits": [0, 5000],
+            "interpolation": null,
+            "ramp_ratio": 0.2
         },
         "base": {
             "type": "JOINT_VELOCITY",
